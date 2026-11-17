@@ -7,7 +7,7 @@ import { ProjectCard } from "./project-card/project-card";
   styleUrl: './projects.scss',
   imports: [ProjectCard]
 })
-export class ProjectsView {
+export class ProjectsPanel {
   projects = [
     {
       imgUrl: 'https://cdn.minhperry.de/images/skyblock.png',
