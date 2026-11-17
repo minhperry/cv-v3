@@ -1,7 +1,7 @@
 import { Component, computed, signal } from "@angular/core";
 import { TranslatePipe } from "@ngx-translate/core";
 import { SKILLS } from "../../content/skills/skills.types";
-import { SkillChip } from "./chip";
+import { SkillChip } from "../../ui/chip/chip";
 
 @Component({
   selector: "skills",
