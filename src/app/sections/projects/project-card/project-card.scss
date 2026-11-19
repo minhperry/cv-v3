@@ -28,4 +28,9 @@
   .pc-img {
     align-self: center;
   }
+
+  .pc-stack {
+    display: flex;
+    flex-wrap: wrap;
+  }
 }

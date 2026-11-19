@@ -14,6 +14,14 @@
     <h2>{{ proj.titleKey | translate }}</h2>
     <p>{{ proj.descKey | translate }}</p>
 
+    @if (proj.stack) {
+      <div class="pc-stack">
+        @for (tech of proj.stack; track tech) {
+          <p-tech-chip [techKey]="tech" />
+        }
+      </div>
+    }
+
     <span>
       @if (proj.links) {
         @for (link of proj.links; track link.url) {
