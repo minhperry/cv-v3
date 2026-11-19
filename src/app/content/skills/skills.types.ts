@@ -10,4 +10,5 @@ export type SkillItem = {
 }
 
 import data from './skills.json';
-export const SKILLS: Record<string,SkillItem> = data;
+export const SKILLS = data;
+export type Skill = keyof typeof SKILLS; 

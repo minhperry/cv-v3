@@ -7,7 +7,7 @@
     <h4 class="skill-header">{{ `skills.groups.${groupKey}` | translate }}</h4>
     <div class="skill-list">
       @for (skillKey of groups()[groupKey]; track skillKey) {
-        @let skillDetail = SKILLS[skillKey];
+        @let skillDetail = getSkillByKey(skillKey);
         <p-chip [basic]="skillDetail.basic">
           {{ skillDetail.name }}
         </p-chip>

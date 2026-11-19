@@ -1,6 +1,6 @@
 import { Component, computed, signal } from "@angular/core";
 import { TranslatePipe } from "@ngx-translate/core";
-import { SKILLS } from "../../content/skills/skills.types";
+import { Skill, SKILLS } from "../../content/skills/skills.types";
 import { SkillChip } from "../../ui/chip/chip";
 
 @Component({
@@ -23,4 +23,8 @@ export class SkillsPanel {
   keys = computed(() => 
     Object.keys(this.groups())
   )
+
+  getSkillByKey(skillKey: string): { name: string, basic?: boolean } {
+    return this.SKILLS[skillKey as Skill];
+  }
 }
