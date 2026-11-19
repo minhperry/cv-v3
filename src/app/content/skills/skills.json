@@ -44,5 +44,7 @@
   "claude-code": { "name": "Claude Code" },
   "codex": { "name": "Codex" },
   "n8n": { "name": "n8n" },
-  "power-automate": { "name": "Power Automate" }
+  "power-automate": { "name": "Power Automate" },
+  "minecraft": { "name": "Minecraft" },
+  "mc-forge": { "name": "Minecraft Forge" }
 }

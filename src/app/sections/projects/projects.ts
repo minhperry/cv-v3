@@ -1,5 +1,6 @@
 import { Component } from "@angular/core";
 import { ProjectCard } from "./project-card/project-card";
+import { ProjectCardItem } from "../../content/projects/projects.type";
 
 @Component({
   selector: 'projects',
@@ -8,11 +9,12 @@ import { ProjectCard } from "./project-card/project-card";
   imports: [ProjectCard]
 })
 export class ProjectsPanel {
-  projects = [
+  projects: ProjectCardItem[] = [
     {
       imgUrl: 'https://cdn.minhperry.de/images/skyblock.png',
       titleKey: 'projects.skyblock.title',
       descKey: 'projects.skyblock.desc',
+      stack: ['angular', 'typescript', 'tailwind', 'expressjs'],
       links: [
         { label: 'Live', url: 'https://skyblock.minhperry.de' },
         { label: 'Forgejo', url: 'https://git.minhperry.de/skyblock-simulator' },
@@ -22,11 +24,13 @@ export class ProjectsPanel {
       imgUrl: '',
       titleKey: 'projects.homelab.title',
       descKey: 'projects.homelab.desc',
+      stack: ['linux', 'docker', 'caddy', 'nginx', 'cloudflare', 'hetzner', 'bash', 'debian'],
     },
     {
       imgUrl: 'https://cdn.minhperry.de/images/skyhanni-logo.png',
       titleKey: 'projects.skyhanni.title',
       descKey: 'projects.skyhanni.desc',
+      stack: ['kotlin', 'mc-forge'],
       links: [
         { label: 'GitHub', url: 'https://github.com/hannibal002/SkyHanni' }
       ],
@@ -35,6 +39,7 @@ export class ProjectsPanel {
       imgUrl: 'https://chibi.minhperry.de/eto2fw2PAnMf.png',
       titleKey: 'projects.swp.title',
       descKey: 'projects.swp.desc',
+      stack: ['kotlin', 'junit']
     },
   ]
 }
