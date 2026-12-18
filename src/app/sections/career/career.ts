@@ -1,13 +1,13 @@
 import { Component } from "@angular/core";
-import { TranslatePipe } from "@ngx-translate/core";
 import { CareerEntry } from "../../content/career/career.types";
 import { CareerEntryRow } from "../../ui/entry-row/entry-row";
+import { SectionFrame } from "../../ui/section-frame/section-frame";
 
 @Component({
   selector: 'career',
   templateUrl: './career.html',
   styleUrl: './career.scss',
-  imports: [TranslatePipe, CareerEntryRow]
+  imports: [CareerEntryRow, SectionFrame]
 })
 export class CareerPanel {
   entries: CareerEntry[] = [

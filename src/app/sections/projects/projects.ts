@@ -1,12 +1,13 @@
 import { Component } from "@angular/core";
 import { ProjectCard } from "./project-card/project-card";
 import { ProjectCardItem } from "../../content/projects/projects.type";
+import { SectionFrame } from "../../ui/section-frame/section-frame";
 
 @Component({
   selector: 'projects',
   templateUrl: './projects.html',
   styleUrl: './projects.scss',
-  imports: [ProjectCard]
+  imports: [ProjectCard, SectionFrame]
 })
 export class ProjectsPanel {
   projects: ProjectCardItem[] = [

@@ -1,0 +1,13 @@
+<nav [pScrollSpy]="spied" #spy="scrollSpy" [attr.aria-label]="'nav.label' | translate">
+  <a class="name" href="#top">Tuan Minh Phan</a>
+
+  <ul>
+    @for (id of sections; track id) {
+      <li>
+        <a [href]="'#' + id" [attr.aria-current]="spy.isActive(id) ? 'true' : null">
+          {{ 'nav.' + id | translate }}
+        </a>
+      </li>
+    }
+  </ul>
+</nav>

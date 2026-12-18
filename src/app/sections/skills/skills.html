@@ -1,20 +1,20 @@
-<h2>Tech stack and skills</h2>
+<p-section-frame sectionId="skills">
+  <p>Tools & Konzepte die ich in Projekten nutze</p>
 
-<h2>Tools & Konzepte die ich in Projekten nutze</h2>
-
-@for (groupKey of keys(); track $index) {
-  <div class="skill-group">
-    <h4 class="skill-header">{{ `skills.groups.${groupKey}` | translate }}</h4>
-    <div class="skill-list">
-      @for (skillKey of groups()[groupKey]; track skillKey) {
-        @let skillDetail = getSkillByKey(skillKey);
-        <p-chip [basic]="skillDetail.basic">
-          {{ skillDetail.name }}
-        </p-chip>
-      } 
+  @for (groupKey of keys(); track $index) {
+    <div class="skill-group">
+      <h3 class="skill-header">{{ `skills.groups.${groupKey}` | translate }}</h3>
+      <div class="skill-list">
+        @for (skillKey of groups()[groupKey]; track skillKey) {
+          @let skillDetail = getSkillByKey(skillKey);
+          <p-chip [basic]="skillDetail.basic">
+            {{ skillDetail.name }}
+          </p-chip>
+        } 
+      </div>
     </div>
-  </div>
-}
+  }
 
-<!-- following jeremy's structure -->
-<p>i am a shitass loser chud</p>
+  <!-- following jeremy's structure -->
+  <p>i am a shitass loser chud</p>
+</p-section-frame>

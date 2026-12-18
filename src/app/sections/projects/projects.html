@@ -1,3 +1,5 @@
-@for (proj of projects; track proj.titleKey) {
-  <p-project-card [project]="proj" [textRight]="$odd" />
-}
+<p-section-frame sectionId="projects">
+  @for (proj of projects; track proj.titleKey) {
+    <p-project-card [project]="proj" [textRight]="$odd" />
+  }
+</p-section-frame>

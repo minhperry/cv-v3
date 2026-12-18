@@ -1,5 +1,16 @@
 {
+  "nav": {
+    "label": "Sections",
+    "projects": "Projects",
+    "career": "Career",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "contact": {
+    "title": "Looking for my first full time role"
+  },
   "skills": {
+    "title": "Tech stack and skills",
     "groups": {
       "frontend": "Frontend & Mobile",
       "backend": "Backend & Data",

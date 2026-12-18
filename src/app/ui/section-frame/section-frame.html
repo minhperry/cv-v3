@@ -1,0 +1,5 @@
+@let id = sectionId();
+<section [id]="id" [attr.aria-labelledby]="id + '-title'">
+  <h2 [id]="id + '-title'">{{ id + '.title' | translate }}</h2>
+  <ng-content />
+</section>

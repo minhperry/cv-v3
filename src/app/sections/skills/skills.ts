@@ -2,12 +2,13 @@ import { Component, computed, signal } from "@angular/core";
 import { TranslatePipe } from "@ngx-translate/core";
 import { Skill, SKILLS } from "../../content/skills/skills.types";
 import { SkillChip } from "../../ui/chip/chip";
+import { SectionFrame } from "../../ui/section-frame/section-frame";
 
 @Component({
   selector: "skills",
   templateUrl: "./skills.html",
   styleUrl: "./skills.scss",
-  imports: [TranslatePipe, SkillChip]
+  imports: [TranslatePipe, SkillChip, SectionFrame]
 })
 export class SkillsPanel {
   readonly SKILLS = SKILLS; 
