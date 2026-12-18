@@ -1,4 +1,80 @@
 :host {
   display: block;
+  padding: var(--spacing-2xl) 0 var(--spacing-xl);
   scroll-margin-top: var(--nav-height);
+}
+
+.role {
+  margin: 0 0 var(--spacing-base);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+h1 {
+  margin: 0;
+}
+
+.pitch {
+  max-width: 48ch;
+  margin: var(--spacing-xl) 0 0;
+  font-size: 1.25rem;
+}
+
+.about {
+  max-width: 60ch;
+  margin: var(--spacing-base) 0 0;
+  color: var(--muted);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-base);
+  margin-top: var(--spacing-xl);
+
+  a {
+    padding: var(--spacing-sm) var(--spacing-base);
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+
+    &.primary,
+    &:hover,
+    &:focus-visible {
+      background: var(--accent);
+      color: var(--bg);
+    }
+
+    &.primary:hover,
+    &.primary:focus-visible {
+      border-color: var(--fg);
+      background: var(--fg);
+    }
+  }
+}
+
+dl {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-base) var(--spacing-xl);
+  margin: var(--spacing-2xl) 0 0;
+  padding-top: var(--spacing-base);
+  border-top: 1px solid var(--faint);
+}
+
+dt {
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+}
+
+dd {
+  margin: var(--spacing-xs) 0 0;
+}
+
+@media (max-width: 600px) {
+  dl {
+    grid-template-columns: 1fr;
+  }
 }
