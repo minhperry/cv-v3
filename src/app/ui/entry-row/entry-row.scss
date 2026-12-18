@@ -1,0 +1,79 @@
+:host {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  column-gap: var(--spacing-xl);
+  padding: var(--spacing-lg) 0;
+}
+
+.date,
+.since {
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.date {
+  padding-top: var(--spacing-xs);
+}
+
+.open,
+.arrow {
+  color: var(--accent);
+}
+
+.org {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  font-weight: 400;
+}
+
+.roles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs) var(--spacing-sm);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.role {
+  display: flex;
+  align-items: baseline;
+  gap: var(--spacing-sm);
+
+  &.past {
+    color: var(--muted);
+  }
+}
+
+.desc {
+  max-width: 62ch;
+  margin: var(--spacing-sm) 0 0;
+  color: var(--muted);
+}
+
+@media (max-width: 600px) {
+  :host {
+    grid-template-columns: 1fr;
+    row-gap: var(--spacing-xs);
+  }
+
+  .date {
+    padding-top: 0;
+  }
+
+  // One role per line, so the arrow always leads the role it points to.
+  .roles {
+    flex-direction: column;
+  }
+
+  .role {
+    flex-wrap: wrap;
+  }
+}

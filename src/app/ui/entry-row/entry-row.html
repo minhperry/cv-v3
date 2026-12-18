@@ -1,0 +1,36 @@
+@let item = entry();
+<div class="date">
+  {{ start() }}
+  @if (end(); as endDate) {
+    – {{ endDate }}
+  } @else {
+    <span class="open">–</span>
+  }
+</div>
+
+<div>
+  <h3 class="org">
+    {{ item.org }}
+    @if (item.carriedOverFrom) {
+      <span class="note">{{ 'career.carried-over' | translate: { org: item.carriedOverFrom } }}</span>
+    }
+  </h3>
+
+  @if (item.roles.length > 1) {
+    <ol class="roles">
+      @for (role of item.roles; track role.start) {
+        <li class="role" [class.past]="!$last">
+          @if (!$first) {
+            <span class="arrow" aria-hidden="true">→</span>
+          }
+          <span>{{ role.titleKey | translate }}</span>
+          <span class="since">{{ role.start }}</span>
+        </li>
+      }
+    </ol>
+  } @else {
+    <div>{{ item.roles[0].titleKey | translate }}</div>
+  }
+
+  <p class="desc">{{ item.descKey | translate }}</p>
+</div>

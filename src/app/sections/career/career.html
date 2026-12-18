@@ -1,0 +1,9 @@
+<h2>{{ 'career.title' | translate }}</h2>
+
+<ol class="entries">
+  @for (entry of entries; track entry.id) {
+    <li>
+      <p-entry-row [entry]="entry" />
+    </li>
+  }
+</ol>
