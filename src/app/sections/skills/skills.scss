@@ -1,22 +1,20 @@
-.skill-list {
+p {
+  margin: var(--spacing-lg) 0;
+  color: var(--muted);
+}
+
+.groups {
+  display: grid;
+  gap: var(--spacing-xl);
+}
+
+h3 {
+  margin: 0 0 var(--spacing-base);
+}
+
+.chips {
   display: flex;
   flex-wrap: wrap;
-  padding: .25rem;
-  margin: .25rem;
-  gap: .5rem;
-  border: 1px solid red;
-}
-
-.skill-header {
-  margin: 0 0 1rem 0;
-
-  &::before {
-    content: ">_ ";
-  }
-}
-
-.skill-group {
-  padding: 1rem;
-  margin: 2rem;
-  border: 1px purple solid;
+  align-items: flex-start;
+  gap: var(--spacing-sm);
 }

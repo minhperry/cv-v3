@@ -1,19 +1,17 @@
 <p-section-frame sectionId="skills">
-  <p>Tools & Konzepte die ich in Projekten nutze</p>
+  <p>{{ 'skills.intro' | translate }}</p>
 
-  @for (groupKey of keys(); track $index) {
-    <div class="skill-group">
-      <h3 class="skill-header">{{ `skills.groups.${groupKey}` | translate }}</h3>
-      <div class="skill-list">
-        @for (skillKey of groups()[groupKey]; track skillKey) {
-          @let skillDetail = getSkillByKey(skillKey);
-          <p-chip [basic]="skillDetail.basic">
-            {{ skillDetail.name }}
-          </p-chip>
-        } 
+  <div class="groups">
+    @for (groupKey of keys(); track groupKey) {
+      <div>
+        <h3>{{ `skills.groups.${groupKey}` | translate }}</h3>
+        <div class="chips">
+          @for (skillKey of groups()[groupKey]; track skillKey) {
+            @let skill = getSkillByKey(skillKey);
+            <p-chip [basic]="skill.basic">{{ skill.name }}</p-chip>
+          }
+        </div>
       </div>
-    </div>
-  }
-
-  <p>i am a shitass loser chud</p>
+    }
+  </div>
 </p-section-frame>
