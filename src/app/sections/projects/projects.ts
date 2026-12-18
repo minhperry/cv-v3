@@ -18,7 +18,7 @@ export class ProjectsPanel {
       stack: ['angular', 'typescript', 'tailwind', 'expressjs'],
       links: [
         { label: 'Live', url: 'https://skyblock.minhperry.de' },
-        { label: 'Forgejo', url: 'https://git.minhperry.de/skyblock-simulator' },
+        { label: 'Forgejo', url: 'https://git.minhperry.de/minh/skyblock-simulator' },
       ],
     },
     {

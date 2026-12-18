@@ -2,11 +2,11 @@
 <div class="pc-root" [class.pc-right]="textRight()">
   <div class="pc-panel pc-img">
     @if (proj.imgUrl) {
-      <img class="img" [src]="proj.imgUrl" />
+      <a [href]="proj.imgUrl" target="_blank" [attr.aria-label]="'projects.open-image' | translate: { title: proj.titleKey | translate }">
+        <img class="img" [src]="proj.imgUrl" alt="" />
+      </a>
     } @else {
-      <div>
-        Kys no image here
-      </div>
+      <span class="pc-empty">{{ 'projects.image-soon' | translate }}</span>
     }
   </div>
 
