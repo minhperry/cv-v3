@@ -8,8 +8,8 @@
 .date,
 .since {
   color: var(--muted);
-  font-size: 0.875rem;
-  font-variant-numeric: tabular-nums;
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
   white-space: nowrap;
 }
 

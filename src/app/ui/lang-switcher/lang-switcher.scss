@@ -1,0 +1,25 @@
+div {
+  display: flex;
+}
+
+button {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  cursor: pointer;
+
+  &:hover,
+  &[aria-pressed='true'] {
+    color: var(--fg);
+  }
+
+  &[aria-pressed='true'] {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.4em;
+  }
+}

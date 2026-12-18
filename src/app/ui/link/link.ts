@@ -19,16 +19,17 @@ import { Component, input } from "@angular/core";
   styles: `
     .link {
       display: inline-flex;
-      text-decoration: none;
-      color: green;
-      padding: var(--spacing-sm) 0;
-      // delete later
-      border: 1px solid palegreen;
-      margin: var(--spacing-sm) var(--spacing-base) var(--spacing-sm) 0;
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+      color: var(--link);
+      padding: var(--spacing-xs) var(--spacing-sm);
+      margin: 0 var(--spacing-sm) 0 calc(-1 * var(--spacing-sm));
 
-      &:hover {
-        text-decoration: underline;
-        filter: brightness(1.8);
+      &:hover,
+      &:focus-visible {
+        background: var(--link);
+        color: var(--bg);
+        text-decoration: none;
       }
 
       .link-icon {
