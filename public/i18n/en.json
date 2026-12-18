@@ -1,16 +1,33 @@
 {
   "nav": {
     "label": "Sections",
+    "language": "Language",
     "projects": "Projects",
     "career": "Career",
     "skills": "Skills",
     "contact": "Contact"
   },
+  "hero": {
+    "role": "Computer science graduate and full-stack developer",
+    "pitch": "I build web applications and run my own servers.",
+    "about": "At work I build features in Angular and Spring Boot and own the end-to-end tests that gate releases. I joined when the product was an empty Angular project and helped it grow into a full SaaS platform.",
+    "see-projects": "See projects",
+    "get-in-touch": "Get in touch",
+    "facts": {
+      "available": { "label": "Available", "value": "From January 2027" },
+      "education": { "label": "Education", "value": "B.Sc. Computer Science, TU Dortmund" },
+      "location": { "label": "Location", "value": "Dortmund, open to moving anywhere in Germany" }
+    }
+  },
   "contact": {
-    "title": "Looking for my first full time role"
+    "title": "Open to my first full-time role.",
+    "looking": "I'm open to full-stack and frontend roles, anywhere in Germany or remote. I'd enjoy a team where I can build features and also look after tests and deployment.",
+    "mail-note": "The address is a forwarding alias, to keep marketing out of my inbox.",
+    "built-with": "Built with Angular"
   },
   "skills": {
     "title": "Tech stack and skills",
+    "intro": "Tools and concepts I use in my projects. Dashed means basic knowledge.",
     "groups": {
       "frontend": "Frontend & Mobile",
       "backend": "Backend & Data",
@@ -38,18 +55,20 @@
   },
   "projects": {
     "title": "Projects",
+    "image-soon": "Image soon",
+    "open-image": "Open image in a new tab: {{title}}",
     "desc": "I have worked on a variety of projects, from small personal projects to large-scale applications. Here are some of the projects I have worked on.",
     "skyblock": {
       "title": "SkyBlock Website",
-      "desc": "A collection of simulators and calculators for game mechanics in \"Hypixel SkyBlock\", built and run on my own, with around 200 monthly visitors. Angular frontend with Tailwind and PrimeNG, plus a small Express backend that proxies requests to the Hypixel API."
+      "desc": "A web application with calculators, simulators and analysis tools for the game \"Hypixel SkyBlock\", which I built myself from concept to deployment. The tools run directly in the browser and share data and formulas, so new ones can be added without implementing a calculation twice."
     },
     "homelab": {
-      "title": "Homelab / Self-hosted Infrastructure",
-      "desc": "A local Debian server and a Hetzner VPS running several self-hosted services, including Git hosting and photo and media management. I run the Docker containers, Caddy reverse proxies and Cloudflare setup, secure the public services, and handle maintenance and troubleshooting myself."
+      "title": "Self-Hosted Linux Infrastructure",
+      "desc": "I run and maintain an Ubuntu VPS at Hetzner and a local Debian server. They host my public websites and several small private services as Docker containers behind a reverse proxy. I hardened the servers myself: SSH configuration, firewall rules and CrowdSec/fail2ban against brute-force attacks."
     },
     "skyhanni": {
       "title": "SkyHanni — Contributor",
-      "desc": "Contributed features and bug fixes to \"SkyHanni\", a community-driven Minecraft mod written in Kotlin, working in an existing codebase and responding to player-facing issues and community feedback."
+      "desc": "Features and bug fixes for a large open-source mod for Hypixel SkyBlock. My largest feature reads an accessory's metadata and shows how much \"Magical Power\" it would give. For this I got to know a large existing codebase and worked the maintainers' feedback into my code."
     },
     "swp": {
       "title": "Software-Praktikum",

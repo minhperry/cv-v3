@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "label": "Các mục",
+    "language": "Ngôn ngữ",
+    "projects": "Dự án",
+    "career": "Kinh nghiệm",
+    "skills": "Kỹ năng",
+    "contact": "Liên hệ"
+  },
+  "hero": {
+    "role": "Cử nhân Khoa học máy tính, lập trình viên full-stack",
+    "pitch": "Mình thích tự vận hành những gì mình xây dựng. Mình phát triển tính năng với Angular và Spring Boot, phụ trách hệ thống kiểm thử end-to-end để đảm bảo chất lượng trước mỗi lần phát hành, và tự quản lý hạ tầng Linux của riêng mình.",
+    "about": "Mình học Khoa học máy tính tại TU Dortmund và từ tháng 7/2025 tham gia phát triển một nền tảng SaaS cho catering sự kiện. Mình bắt đầu khi đó còn là một dự án Angular trống và đã góp phần xây dựng nó thành một sản phẩm hoàn chỉnh, từ REST API đến giao diện web và di động.",
+    "see-projects": "Xem dự án",
+    "get-in-touch": "Liên hệ",
+    "facts": {
+      "available": { "label": "Có thể bắt đầu", "value": "Từ tháng 1/2027" },
+      "education": { "label": "Học vấn", "value": "Cử nhân Khoa học máy tính, TU Dortmund" },
+      "location": { "label": "Nơi ở", "value": "Dortmund, Đức" }
+    }
+  },
+  "contact": {
+    "title": "Mình đang tìm công việc toàn thời gian đầu tiên",
+    "looking": "Mình sẵn sàng cho các vị trí full-stack và frontend, ở bất kỳ đâu tại Đức hoặc làm việc từ xa. Mình mong được làm trong một đội ngũ nơi mình vừa phát triển tính năng, vừa chăm lo kiểm thử và triển khai.",
+    "mail-note": "Đây là địa chỉ chuyển tiếp, để hộp thư của mình không bị ngập trong quảng cáo.",
+    "built-with": "Xây dựng bằng Angular"
+  },
+  "skills": {
+    "title": "Công nghệ và kỹ năng",
+    "intro": "Các công cụ và khái niệm mình dùng trong dự án",
+    "groups": {
+      "frontend": "Frontend & Mobile",
+      "backend": "Backend & Dữ liệu",
+      "test-release": "Kiểm thử & Phát hành",
+      "ops": "Vận hành & Self-hosting",
+      "tools": "Công cụ"
+    }
+  },
+  "career": {
+    "title": "Kinh nghiệm và học vấn",
+    "carried-over": "tiếp nhận sản phẩm và đội ngũ từ {{org}}",
+    "palooza": {
+      "working-student": "Working Student, Full-Stack",
+      "engineer": "Software Engineer (QA)",
+      "desc": "Phát triển tính năng với Angular, Ionic và Spring Boot cho một nền tảng SaaS đa khách hàng trong lĩnh vực catering sự kiện, cùng với hạ tầng kiểm thử end-to-end để đảm bảo chất lượng trước khi phát hành."
+    },
+    "degree": {
+      "role": "Cử nhân Khoa học máy tính (B.Sc.)",
+      "desc": "Khóa luận tốt nghiệp: Generating Multiple Alternative Paths for Personalized Route Planning."
+    },
+    "tutor": {
+      "role": "Trợ giảng sinh viên, Cấu trúc dữ liệu & Lập trình 2",
+      "desc": "Hỗ trợ hơn 50 sinh viên trong các buổi bài tập và chấm bài lập trình."
+    }
+  },
+  "projects": {
+    "title": "Dự án",
+    "image-soon": "Sắp có hình",
+    "open-image": "Mở hình trong tab mới: {{title}}",
+    "desc": "Mình đã tham gia nhiều dự án khác nhau, từ dự án cá nhân nhỏ đến các ứng dụng lớn. Dưới đây là một số dự án tiêu biểu.",
+    "skyblock": {
+      "title": "SkyBlock Website",
+      "desc": "Bộ công cụ mô phỏng và tính toán cho các cơ chế trong game “Hypixel SkyBlock”, do mình tự phát triển và vận hành, với khoảng 200 lượt khách mỗi tháng. Frontend dùng Angular với Tailwind và PrimeNG, kèm một backend Express nhỏ để chuyển tiếp yêu cầu đến API của Hypixel."
+    },
+    "homelab": {
+      "title": "Homelab / Hạ tầng tự quản lý",
+      "desc": "Một máy chủ Debian tại nhà và một VPS Hetzner chạy nhiều dịch vụ tự host, gồm lưu trữ Git và quản lý ảnh, phương tiện. Mình tự vận hành các container Docker, reverse proxy Caddy và cấu hình Cloudflare, bảo mật các dịch vụ công khai, đồng thời tự bảo trì và xử lý sự cố."
+    },
+    "skyhanni": {
+      "title": "SkyHanni — Contributor",
+      "desc": "Đóng góp tính năng và sửa lỗi cho “SkyHanni”, một mod Minecraft viết bằng Kotlin do cộng đồng phát triển. Mình làm việc trên codebase có sẵn, xử lý các vấn đề người chơi gặp phải và phản hồi từ cộng đồng."
+    },
+    "swp": {
+      "title": "Software-Praktikum",
+      "desc": "Môn thực hành phần mềm tại TU Dortmund, dùng Kotlin với framework BGW. Đầu tiên là một game bài tự làm, sau đó là board game “Bonsai” làm theo nhóm, từ thiết kế UML, lập trình với commit hằng ngày, kiểm thử bằng JUnit cho đến triển khai."
+    }
+  }
+}

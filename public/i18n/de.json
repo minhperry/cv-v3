@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "label": "Abschnitte",
+    "language": "Sprache",
+    "projects": "Projekte",
+    "career": "Werdegang",
+    "skills": "Skills",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "role": "Informatik-Absolvent und Full-Stack-Entwickler",
+    "pitch": "Ich entwickle Webanwendungen und betreibe meine eigenen Server.",
+    "about": "Im Job setze ich Funktionen mit Angular und Spring Boot um und verantworte die End-to-End-Tests, die Releases absichern. Eingestiegen bin ich, als das Produkt noch ein leeres Angular-Projekt war, und habe es bis zur vollständigen SaaS-Plattform mitentwickelt.",
+    "see-projects": "Projekte ansehen",
+    "get-in-touch": "Kontakt aufnehmen",
+    "facts": {
+      "available": { "label": "Verfügbar", "value": "Ab Januar 2027" },
+      "education": { "label": "Ausbildung", "value": "B.Sc. Informatik, TU Dortmund" },
+      "location": { "label": "Standort", "value": "Dortmund, deutschlandweit umzugsbereit" }
+    }
+  },
+  "contact": {
+    "title": "Offen für meine erste Vollzeitstelle.",
+    "looking": "Ich bin offen für Full-Stack- und Frontend-Stellen, deutschlandweit oder remote. Ich freue mich auf ein Team, in dem ich Features baue und mich auch um Tests und Deployment kümmere.",
+    "mail-note": "Die Adresse ist ein Weiterleitungs-Alias, damit keine Werbung in meinem Postfach landet.",
+    "built-with": "Erstellt mit Angular"
+  },
+  "skills": {
+    "title": "Tech-Stack und Skills",
+    "intro": "Tools und Konzepte, die ich in Projekten nutze. Gestrichelt bedeutet Grundkenntnisse.",
+    "groups": {
+      "frontend": "Frontend & Mobile",
+      "backend": "Backend & Daten",
+      "test-release": "Test & Release",
+      "ops": "Betrieb & Self-Hosting",
+      "tools": "Werkzeuge"
+    }
+  },
+  "career": {
+    "title": "Werdegang",
+    "carried-over": "Produkt und Team von {{org}} übernommen",
+    "palooza": {
+      "working-student": "Werkstudent, Full-Stack",
+      "engineer": "Software Engineer (QA)",
+      "desc": "Entwicklung von Funktionen mit Angular, Ionic und Spring Boot für eine mandantenfähige SaaS-Plattform für Event-Catering sowie der End-to-End-Testinfrastruktur, die Releases vor der Produktion absichert."
+    },
+    "degree": {
+      "role": "B.Sc. Informatik",
+      "desc": "Bachelorarbeit: Generating Multiple Alternative Paths for Personalized Route Planning."
+    },
+    "tutor": {
+      "role": "Studentische Hilfskraft, Datenstrukturen & Programmierung 2",
+      "desc": "Betreuung von über 50 Studierenden in Übungen und Bewertung ihrer Programmieraufgaben."
+    }
+  },
+  "projects": {
+    "title": "Projekte",
+    "image-soon": "Bild folgt",
+    "open-image": "Bild in neuem Tab öffnen: {{title}}",
+    "desc": "Ich habe an verschiedenen Projekten gearbeitet, von kleinen persönlichen Projekten bis zu großen Anwendungen. Hier ist eine Auswahl.",
+    "skyblock": {
+      "title": "SkyBlock Website",
+      "desc": "Eine Webanwendung mit Rechnern, Simulatoren und Analysewerkzeugen für das Spiel „Hypixel SkyBlock“, vom Konzept bis zum Deployment selbst entwickelt. Die Tools rechnen direkt im Browser und teilen sich Daten und Formeln, sodass neue Tools hinzukommen können, ohne Berechnungen ein zweites Mal umzusetzen."
+    },
+    "homelab": {
+      "title": "Selbst betriebene Linux-Infrastruktur",
+      "desc": "Ich betreibe und pflege einen Ubuntu-VPS bei Hetzner und einen lokalen Debian-Server. Darauf laufen meine öffentlichen Websites und mehrere kleine private Dienste als Docker-Container hinter einem Reverse Proxy. Die Server habe ich selbst abgesichert: SSH-Konfiguration, Firewall-Regeln und CrowdSec/fail2ban gegen Brute-Force-Angriffe."
+    },
+    "skyhanni": {
+      "title": "SkyHanni — Contributor",
+      "desc": "Features und Bugfixes für eine große Open-Source-Mod für Hypixel SkyBlock. Mein größtes Feature liest die Metadaten eines Accessories aus und zeigt an, wie viel „Magical Power“ es geben würde. Dafür habe ich mich in eine große bestehende Codebasis eingearbeitet und das Feedback der Maintainer umgesetzt."
+    },
+    "swp": {
+      "title": "Software-Praktikum",
+      "desc": "Ein Praktikum an der TU Dortmund in Kotlin mit dem BGW-Framework. Zuerst ein allein entwickeltes Kartenspiel, dann das Brettspiel „Bonsai“ im Team, vom UML-Entwurf über die Implementierung mit täglichen Commits und Tests mit JUnit bis zum Deployment."
+    }
+  }
+}
