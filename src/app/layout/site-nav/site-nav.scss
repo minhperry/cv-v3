@@ -10,7 +10,7 @@
 nav {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  gap: 0 var(--spacing-lg);
   box-sizing: border-box;
   max-width: var(--page-width);
   height: var(--nav-height);
@@ -24,15 +24,20 @@ ul {
   margin: 0;
   padding: 0;
   list-style: none;
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
 }
 
 a {
   color: var(--muted);
   text-decoration: none;
 
-  &:hover,
-  &[aria-current] {
+  &:hover {
     color: var(--fg);
+  }
+
+  &[aria-current] {
+    color: var(--accent);
   }
 
   &[aria-current] {
@@ -43,16 +48,19 @@ a {
 }
 
 .name {
+  margin-right: auto;
   color: var(--fg);
 }
 
 @media (max-width: 600px) {
-  .name {
-    display: none;
+  nav {
+    flex-wrap: wrap;
+    align-content: space-evenly;
   }
 
   ul {
-    flex: 1;
+    order: 1;
+    flex-basis: 100%;
     justify-content: space-between;
     gap: var(--spacing-sm);
   }
