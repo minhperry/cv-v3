@@ -1,4 +1,4 @@
-import { DestroyRef, Directive, afterNextRender, inject, input, signal } from "@angular/core";
+import { DestroyRef, Directive, afterNextRender, computed, effect, inject, input, signal } from "@angular/core";
 
 @Directive({
   selector: '[pScrollSpy]',
@@ -9,9 +9,23 @@ export class ScrollSpy {
 
   private crossing = signal<string | null>(null);
   private atEnd = signal(false);
+  private active = computed(() => this.atEnd() ? this.ids().at(-1)! : this.crossing());
 
   constructor() {
     const destroyRef = inject(DestroyRef);
+
+    let initial = true;
+    effect(() => {
+      const id = this.active();
+      if (!id) return;
+      if (initial) {
+        initial = false;
+        return;
+      }
+
+      const hash = id === 'top' ? '' : `#${id}`;
+      history.replaceState(history.state, '', location.pathname + location.search + hash);
+    });
 
     afterNextRender(() => {
       const targets = this.ids()
@@ -40,6 +54,6 @@ export class ScrollSpy {
   }
 
   isActive(id: string): boolean {
-    return (this.atEnd() ? this.ids().at(-1) : this.crossing()) === id;
+    return this.active() === id;
   }
 }
