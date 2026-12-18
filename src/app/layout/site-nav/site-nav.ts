@@ -11,6 +11,5 @@ import { ScrollSpy } from "../../directives/scroll-spy";
 })
 export class SiteNav {
   readonly sections = SECTIONS;
-  // The hero is spied on too, so no link is highlighted at the top of the page.
   readonly spied = ['top', ...SECTIONS];
 }

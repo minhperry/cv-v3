@@ -1,6 +1,3 @@
-/* Global styles. The site is dark-only: no prefers-color-scheme branch anywhere.
-   Only genuinely global rules live here; everything else is component-scoped. */
-
 @use 'styles/tokens';
 @use 'styles/reset';
 @use 'styles/type';

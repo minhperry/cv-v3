@@ -1,5 +1,4 @@
 :host {
   display: block;
-  /* So #top scrolls all the way up, past the heading margin. */
   scroll-margin-top: var(--nav-height);
 }
