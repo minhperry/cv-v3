@@ -10,6 +10,7 @@ import { Component, input } from "@angular/core";
   },
   styles: `
     :host {
+      display: inline-block;
       margin: .25rem;
       padding: .25rem;
       border: 1px yellow solid;

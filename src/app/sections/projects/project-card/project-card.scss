@@ -34,3 +34,15 @@
     flex-wrap: wrap;
   }
 }
+
+@media (max-width: 600px) {
+  .img {
+    max-width: 100%;
+  }
+
+  .pc-root,
+  .pc-root.pc-right {
+    flex-direction: column !important;
+    align-items: stretch;
+  }
+}

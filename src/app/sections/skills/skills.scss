@@ -1,5 +1,6 @@
 .skill-list {
   display: flex;
+  flex-wrap: wrap;
   padding: .25rem;
   margin: .25rem;
   gap: .5rem;
