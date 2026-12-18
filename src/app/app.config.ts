@@ -1,6 +1,7 @@
-import { ApplicationConfig, provideBrowserGlobalErrorListeners } from '@angular/core';
+import { ApplicationConfig, inject, provideAppInitializer, provideBrowserGlobalErrorListeners } from '@angular/core';
 import { provideTranslateService } from '@ngx-translate/core';
 import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
+import { LocaleService } from './i18n/locale.service';
 
 export const appConfig: ApplicationConfig = {
   providers: [
@@ -10,8 +11,8 @@ export const appConfig: ApplicationConfig = {
         prefix: '/i18n/',
         suffix: '.json'
       }),
-      fallbackLang: 'en',
-      lang: 'en'
-    })
+      fallbackLang: 'en'
+    }),
+    provideAppInitializer(() => inject(LocaleService).init())
   ],
 };
