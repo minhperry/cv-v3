@@ -6,7 +6,6 @@ import { SectionFrame } from "../../ui/section-frame/section-frame";
 @Component({
   selector: 'projects',
   templateUrl: './projects.html',
-  styleUrl: './projects.scss',
   imports: [ProjectCard, SectionFrame]
 })
 export class ProjectsPanel {

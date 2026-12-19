@@ -27,7 +27,9 @@
   },
   "skills": {
     "title": "Công nghệ và kỹ năng",
-    "intro": "Các công cụ và khái niệm mình dùng trong dự án",
+    "intro": "Các công cụ và khái niệm mình dùng trong dự án.",
+    "practical": "Kinh nghiệm thực tế",
+    "basic": "Kiến thức cơ bản",
     "groups": {
       "frontend": "Frontend & Mobile",
       "backend": "Backend & Dữ liệu",
@@ -57,7 +59,6 @@
     "title": "Dự án",
     "image-soon": "Sắp có hình",
     "open-image": "Mở hình trong tab mới: {{title}}",
-    "desc": "Mình đã tham gia nhiều dự án khác nhau, từ dự án cá nhân nhỏ đến các ứng dụng lớn. Dưới đây là một số dự án tiêu biểu.",
     "skyblock": {
       "title": "SkyBlock Website",
       "desc": "Bộ công cụ mô phỏng và tính toán cho các cơ chế trong game “Hypixel SkyBlock”, do mình tự phát triển và vận hành, với khoảng 200 lượt khách mỗi tháng. Frontend dùng Angular với Tailwind và PrimeNG, kèm một backend Express nhỏ để chuyển tiếp yêu cầu đến API của Hypixel."

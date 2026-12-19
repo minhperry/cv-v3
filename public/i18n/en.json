@@ -27,7 +27,9 @@
   },
   "skills": {
     "title": "Tech stack and skills",
-    "intro": "Tools and concepts I use in my projects. Dashed means basic knowledge.",
+    "intro": "Tools and concepts I use in my projects.",
+    "practical": "Hands-on experience",
+    "basic": "Basic knowledge",
     "groups": {
       "frontend": "Frontend & Mobile",
       "backend": "Backend & Data",
@@ -57,7 +59,6 @@
     "title": "Projects",
     "image-soon": "Image soon",
     "open-image": "Open image in a new tab: {{title}}",
-    "desc": "I have worked on a variety of projects, from small personal projects to large-scale applications. Here are some of the projects I have worked on.",
     "skyblock": {
       "title": "SkyBlock Website",
       "desc": "A web application with calculators, simulators and analysis tools for the game \"Hypixel SkyBlock\", which I built myself from concept to deployment. The tools run directly in the browser and share data and formulas, so new ones can be added without implementing a calculation twice."

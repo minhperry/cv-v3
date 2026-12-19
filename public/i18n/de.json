@@ -27,7 +27,9 @@
   },
   "skills": {
     "title": "Tech-Stack und Skills",
-    "intro": "Tools und Konzepte, die ich in Projekten nutze. Gestrichelt bedeutet Grundkenntnisse.",
+    "intro": "Tools und Konzepte, die ich in Projekten nutze.",
+    "practical": "Praxiserfahrung",
+    "basic": "Grundkenntnisse",
     "groups": {
       "frontend": "Frontend & Mobile",
       "backend": "Backend & Daten",
@@ -57,7 +59,6 @@
     "title": "Projekte",
     "image-soon": "Bild folgt",
     "open-image": "Bild in neuem Tab öffnen: {{title}}",
-    "desc": "Ich habe an verschiedenen Projekten gearbeitet, von kleinen persönlichen Projekten bis zu großen Anwendungen. Hier ist eine Auswahl.",
     "skyblock": {
       "title": "SkyBlock Website",
       "desc": "Eine Webanwendung mit Rechnern, Simulatoren und Analysewerkzeugen für das Spiel „Hypixel SkyBlock“, vom Konzept bis zum Deployment selbst entwickelt. Die Tools rechnen direkt im Browser und teilen sich Daten und Formeln, sodass neue Tools hinzukommen können, ohne Berechnungen ein zweites Mal umzusetzen."
