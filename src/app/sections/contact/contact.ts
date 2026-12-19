@@ -16,6 +16,7 @@ export class ContactPanel {
   readonly profiles = [
     { name: 'GitHub', icon: 'github', url: 'https://github.com/minhperry' },
     { name: 'GitLab', icon: 'gitlab', url: 'https://gitlab.com/minhperry' },
+    { name: 'Forgejo', icon: 'forgejo', url: 'https://git.minhperry.de/minh' },
     { name: 'LinkedIn', icon: 'linkedin', url: 'https://www.linkedin.com/in/ptm2002' },
     { name: 'Xing', icon: 'xing', url: 'https://www.xing.com/profile/TuanMinh_Phan' },
   ];
