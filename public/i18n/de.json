@@ -53,6 +53,17 @@
     "tutor": {
       "role": "Studentische Hilfskraft, Datenstrukturen & Programmierung 2",
       "desc": "Betreuung von über 50 Studierenden in Übungen und Bewertung ihrer Programmieraufgaben."
+    },
+    "also": {
+      "title": "Außerdem",
+      "paper": {
+        "title": "Co-Autor, „MultiMed-ST: Large-scale Many-to-many Multilingual Medical Speech Translation“ (EMNLP 2025)",
+        "desc": "KI-gestützte medizinische Übersetzungen geprüft."
+      },
+      "dokomi": {
+        "title": "Helfer auf der DoKomi, einer Anime- und Japan-Convention in Düsseldorf",
+        "desc": "2026: bezahlter Einsatz an der Infotheke und bei der Ausweiskontrolle für 18+-Bändchen. 2024 und 2025: ehrenamtlich, Gäste zu ihren Workshops begleitet."
+      }
     }
   },
   "projects": {

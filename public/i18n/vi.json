@@ -53,6 +53,17 @@
     "tutor": {
       "role": "Trợ giảng sinh viên, Cấu trúc dữ liệu & Lập trình 2",
       "desc": "Hỗ trợ hơn 50 sinh viên trong các buổi bài tập và chấm bài lập trình."
+    },
+    "also": {
+      "title": "Ngoài ra",
+      "paper": {
+        "title": "Đồng tác giả, “MultiMed-ST: Large-scale Many-to-many Multilingual Medical Speech Translation” (EMNLP 2025)",
+        "desc": "Kiểm tra các bản dịch y khoa có hỗ trợ của AI."
+      },
+      "dokomi": {
+        "title": "Tình nguyện viên tại DoKomi, lễ hội anime và văn hóa Nhật Bản ở Düsseldorf",
+        "desc": "Hướng dẫn khách đến các buổi workshop."
+      }
     }
   },
   "projects": {
