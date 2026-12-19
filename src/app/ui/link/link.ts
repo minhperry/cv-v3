@@ -3,7 +3,8 @@ import { Component, input } from "@angular/core";
 @Component({
   selector: 'p-link',
   template: `
-    <a class="link" [href]="to()" [target]="newTab() ? '_blank' : '_self'">
+    <a class="link" [href]="to()" [target]="newTab() ? '_blank' : '_self'"
+       [attr.aria-description]="tip() || null">
       {{ label() }}
       @if (newTab()) {
         <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" 
@@ -15,8 +16,37 @@ import { Component, input } from "@angular/core";
         </svg>
       }
     </a>
+    @if (tip()) {
+      <span class="tip" aria-hidden="true">{{ tip() }}</span>
+    }
   `,
   styles: `
+    :host {
+      position: relative;
+      display: inline-block;
+    }
+
+    .tip {
+      position: absolute;
+      bottom: calc(100% + var(--spacing-sm));
+      left: calc(-1 * var(--spacing-sm));
+      z-index: 1;
+      box-sizing: border-box;
+      display: none;
+      width: min(16rem, 80vw);
+      padding: var(--spacing-sm);
+      border: 1px solid var(--accent);
+      background: var(--link-tint);
+      box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 50%);
+      color: var(--fg);
+      font-size: 0.875rem;
+    }
+
+    .link:hover + .tip,
+    .link:focus-visible + .tip {
+      display: block;
+    }
+
     .link {
       display: inline-flex;
       text-decoration: underline;
@@ -46,4 +76,5 @@ export class Link {
   to = input.required<string>();
   label = input.required<string>();
   newTab = input<boolean>(true);
+  tip = input<string>('');
 }
