@@ -1,3 +1,20 @@
+.links {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cvs {
+  margin-left: auto;
+  // cancels the last link's margin and padding, so its text ends at the panel edge
+  margin-right: calc(-2 * var(--spacing-sm));
+}
+
+@media (max-width: 600px) {
+  .cvs {
+    margin: 0;
+  }
+}
+
 footer {
   display: flex;
   flex-wrap: wrap;

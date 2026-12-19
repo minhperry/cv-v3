@@ -1,11 +1,18 @@
 <p-section-frame sectionId="contact">
   <p>{{ 'contact.looking' | translate }}</p>
 
-  <div>
-    <p-link to="mailto:me@minh.pt" label="me@minh.pt" [newTab]="false" />
-    <p-info-tip [text]="'contact.mail-note' | translate" />
-    <p-link to="https://github.com/minhperry" label="GitHub" />
-    <p-link to="https://www.linkedin.com/in/ptm2002" label="LinkedIn" />
+  <div class="links">
+    <div>
+      <p-link to="mailto:me@minh.pt" label="me@minh.pt" [newTab]="false" />
+      <p-info-tip [text]="'contact.mail-note' | translate" />
+      <p-link to="https://github.com/minhperry" label="GitHub" />
+      <p-link to="https://www.linkedin.com/in/ptm2002" label="LinkedIn" />
+    </div>
+
+    <div class="cvs">
+      <p-link to="/cv/TuanMinhPhan_Lebenslauf.pdf" label="Lebenslauf (DE)" />
+      <p-link to="/cv/TuanMinhPhan_CV_EN.pdf" label="CV (EN)" />
+    </div>
   </div>
 
   <footer>
