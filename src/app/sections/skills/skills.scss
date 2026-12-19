@@ -1,4 +1,8 @@
 p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--spacing-sm);
   margin: var(--spacing-lg) 0;
   color: var(--muted);
 }

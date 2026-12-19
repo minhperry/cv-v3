@@ -1,5 +1,9 @@
 <p-section-frame sectionId="skills">
-  <p>{{ 'skills.intro' | translate }}</p>
+  <p>
+    {{ 'skills.intro' | translate }}
+    <p-chip>{{ 'skills.practical' | translate }}</p-chip>
+    <p-chip [basic]="true">{{ 'skills.basic' | translate }}</p-chip>
+  </p>
 
   <div class="groups">
     @for (groupKey of keys(); track groupKey) {
