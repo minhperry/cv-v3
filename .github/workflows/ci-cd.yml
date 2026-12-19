@@ -34,7 +34,7 @@ jobs:
         with:
           switches: -avzr --delete-before
           path: dist/cv-v3/browser/
-          remote_path: /var/www/portfolio-ssr
+          remote_path: /var/www/cv-v3/
           remote_host: ${{ secrets.VPS_IP }}
           remote_user: ${{ secrets.VPS_USER }}
           remote_key: ${{ secrets.SSH_KEY }}
