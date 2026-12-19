@@ -3,7 +3,34 @@
   flex-wrap: wrap;
 }
 
+.reach {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.profile {
+  display: flex;
+  padding: var(--spacing-sm);
+  color: var(--link);
+
+  &:hover,
+  &:focus-visible {
+    background: var(--link);
+    color: var(--bg);
+  }
+}
+
+// the svg files are black, so they are used as a mask to take the link color
+.icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  background: currentColor;
+  mask: center / contain no-repeat;
+}
+
 .cvs {
+  align-self: center;
   margin-left: auto;
   // cancels the last link's margin and padding, so its text ends at the panel edge
   margin-right: calc(-2 * var(--spacing-sm));

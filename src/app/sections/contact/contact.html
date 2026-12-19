@@ -2,11 +2,15 @@
   <p>{{ 'contact.looking' | translate }}</p>
 
   <div class="links">
-    <div>
+    <div class="reach">
       <p-link to="mailto:me@minh.pt" label="me@minh.pt" [newTab]="false"
               [tip]="'contact.mail-note' | translate" />
-      <p-link to="https://github.com/minhperry" label="GitHub" />
-      <p-link to="https://www.linkedin.com/in/ptm2002" label="LinkedIn" />
+      @for (profile of profiles; track profile.icon) {
+        <a class="profile" [href]="profile.url" target="_blank"
+           [attr.aria-label]="profile.name" [title]="profile.name">
+          <span class="icon" [style.mask-image]="'url(/icons/' + profile.icon + '.svg)'"></span>
+        </a>
+      }
     </div>
 
     <div class="cvs">
