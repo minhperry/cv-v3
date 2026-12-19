@@ -7,3 +7,56 @@
     border-top: 1px solid var(--faint);
   }
 }
+
+.also {
+  margin-top: var(--spacing-lg);
+
+  h3 {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  // same columns as p-entry-row, so the dates line up
+  li {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    column-gap: var(--spacing-xl);
+    padding: var(--spacing-base) 0;
+  }
+
+  li + li {
+    border-top: 1px solid var(--faint);
+  }
+
+  p {
+    margin: 0;
+  }
+
+  .date {
+    padding-top: 0.125rem;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+  }
+
+  .what {
+    font-weight: 600;
+  }
+
+  .note {
+    color: var(--muted);
+  }
+}
+
+@media (max-width: 600px) {
+  .also li {
+    grid-template-columns: 1fr;
+    row-gap: var(--spacing-xs);
+  }
+}
